@@ -245,25 +245,32 @@ button {
   text-transform: uppercase;
 }
 
+
 /* INTRO */
 
 .intro {
   background: var(--chalk);
+  padding-top: 145px;
+  padding-bottom: 155px;
+}
+
+.intro > .section-kicker {
+  margin-bottom: 65px;
 }
 
 .intro-content {
   display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
-  gap: 12%;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 10%;
   align-items: end;
-  margin-top: 65px;
+  margin-top: 0;
 }
 
 .intro-statement {
-  max-width: 800px;
+  max-width: 780px;
   font-family: var(--serif);
-  font-size: clamp(48px, 6.5vw, 88px);
-  line-height: 1.05;
+  font-size: clamp(55px, 6.5vw, 88px);
+  line-height: 1.02;
   color: var(--forest);
 }
 
@@ -273,6 +280,8 @@ button {
 
 .intro-details {
   padding-bottom: 8px;
+  border-left: 2px solid var(--terracotta);
+  padding-left: 28px;
 }
 
 .intro-details p {
@@ -286,6 +295,7 @@ button {
   color: var(--forest);
   border-color: var(--terracotta);
 }
+
 
 /* FEATURED PROJECTS */
 
@@ -301,16 +311,17 @@ button {
 }
 
 .section-heading {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 0.55fr;
   justify-content: space-between;
   align-items: end;
-  gap: 50px;
-  margin-bottom: 65px;
+  gap: 70px;
+  margin-bottom: 75px;
 }
 
 .section-heading h2 {
   font-family: var(--serif);
-  font-size: clamp(60px, 8vw, 108px);
+  font-size: clamp(65px, 8vw, 108px);
   line-height: 0.95;
   font-weight: 400;
   margin-top: 35px;
@@ -321,11 +332,12 @@ button {
 }
 
 .section-heading > p {
-  max-width: 280px;
-  color: rgba(241,235,221,0.75);
-  font-size: 12px;
+  max-width: 310px;
+  color: rgba(241,235,221,0.8);
+  font-size: 13px;
   line-height: 2;
-  padding-bottom: 8px;
+  padding: 0 0 10px 25px;
+  border-left: 2px solid var(--terracotta);
 }
 
 .featured-image {
@@ -943,3 +955,37 @@ button {
     animation-duration: 0.01ms !important;
   }
 }
+
+@media (max-width: 700px) {
+  .intro {
+    padding-top: 90px;
+    padding-bottom: 100px;
+  }
+
+  .intro > .section-kicker {
+    margin-bottom: 40px;
+  }
+
+  .intro-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .intro-statement {
+    font-size: 58px;
+  }
+
+  .intro-details {
+    margin-left: 5px;
+  }
+
+  .section-heading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .section-heading > p {
+    margin-top: 0;
+  }
+}
+
